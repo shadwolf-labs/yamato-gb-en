@@ -1,0 +1,10 @@
+# Game data and build outputs are never committed
+*.gb
+*.gbc
+*.sav
+*.state
+*.ttf
+builds/
+images/
+script/*_jp.txt
+__pycache__/

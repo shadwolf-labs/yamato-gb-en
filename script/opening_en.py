@@ -1,0 +1,27 @@
+# English for the opening narration (messages shown in this order by the intro, list at $232D).
+# Each message is up to 4 lines; each line must fit 144 pixels in the pixel font (checked by the build).
+OPENING = {
+    51: ["The year is 2199.",
+         "Planet bombs launched",
+         "by the Gamilas have",
+         "spread radiation across"],
+    52: ["the Earth's surface and",
+         "deep underground.",
+         "Earth was a beautiful",
+         "planet no more."],
+    53: ["Then, on Mars, Kodai",
+         "and Shima discovered",
+         "a mysterious capsule."],
+    54: ["It held a message from",
+         "Starsha of Iscandar,",
+         "offering a device to",
+         "remove the radiation."],
+    95: ["One year left until",
+         "humanity's extinction."],
+    96: ["In the midst of fierce",
+         "Gamilas attacks,"],
+    100: ["the Space Battleship",
+          "Yamato set out on a",
+          "296,000 light-year",
+          "journey."],
+}
