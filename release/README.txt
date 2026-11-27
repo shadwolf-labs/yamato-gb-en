@@ -5,7 +5,7 @@ Version 1.0 (2026-11-26)
 WHAT YOU NEED
 - The No-Intro dump of the game (the only known dump):
     Uchuu Senkan Yamato (Japan).gb  262,144 bytes  CRC32 5bf747f8  MD5 cee4efe750f6bb6ad685a9d1d912a1ca
-- An xdelta patcher: Delta Patcher, xdelta3, xdeltaUI, or Rom Patcher JS (in a web browser).
+- An xdelta patcher: Delta Patcher (tested), xdelta3, xdeltaUI, or Rom Patcher JS (in a web browser).
 - To play: any Game Boy emulator, or a flash cart that supports MBC1.
 
 Every patcher above checks the file before patching. If it says the file is "not the right one" or reports a

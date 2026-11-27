@@ -33,7 +33,8 @@ the No-Intro dump of the game:
 
 This is the only known dump of the game. Use any xdelta patcher: Delta Patcher, xdelta3, xdeltaUI, or
 [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in a web browser. `release/README.txt` has
-step-by-step instructions and the checksum of the patched ROM.
+step-by-step instructions and the checksum of the patched ROM. The patch was tested with
+[Delta Patcher](https://github.com/marco-calautti/DeltaPatcher), which refuses to patch a file that doesn't match.
 
 The patched ROM is 512 KB (the original is 256 KB; the extra space holds the English text and graphics). It runs in
 any Game Boy emulator, and on flash carts that support MBC1.
